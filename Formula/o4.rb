@@ -5,8 +5,8 @@ class O4 < Formula
   # every platform it loads the formula on, so the Apple Silicon build is
   # the unconditional default and each Linux platform overrides it; the
   # arch requirement is what stops an install on an Intel Mac.
-  url "https://github.com/Open4rena/o4-releases/releases/download/v0.5.43/o4-macos-arm64.tar.gz"
-  sha256 "fc2ea70d95c32d6e77bd8b1aa97019c4b4cdabbcef73c67b1c6232a1741d9967"
+  url "https://github.com/Open4rena/o4-releases/releases/download/v0.5.44/o4-macos-arm64.tar.gz"
+  sha256 "7886487e0d60bef6a843d57a580d073f7dc19b75f2c136abedcf9a1e7278f069"
   # Proprietary: distributed under the EULA in the releases repository.
   license :cannot_represent
 
@@ -16,13 +16,13 @@ class O4 < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/Open4rena/o4-releases/releases/download/v0.5.43/o4-linux-arm64.tar.gz"
-      sha256 "bd2422c9c78d13c713bf88c54b2d427ba1ffcc2009bb64c4c3c2cefd8e527bfd"
+      url "https://github.com/Open4rena/o4-releases/releases/download/v0.5.44/o4-linux-arm64.tar.gz"
+      sha256 "8c1c6a3f2026f33f35a36d5f4e71df656e400118b675b74f29181bd41cc77a1d"
     end
 
     on_intel do
-      url "https://github.com/Open4rena/o4-releases/releases/download/v0.5.43/o4-linux-x86_64.tar.gz"
-      sha256 "6ae27fb497d83e4810236570bf23676ad53a60c22ddcb3b34e8bdf2da2c73dc1"
+      url "https://github.com/Open4rena/o4-releases/releases/download/v0.5.44/o4-linux-x86_64.tar.gz"
+      sha256 "c142fe7cea82c3adbe6f24dc190df7e4debe495afccd7f4bce3c81d19dbb3e25"
     end
   end
 
